@@ -19,7 +19,7 @@
 1. Ouvrez le Launcher Minecraft, cliquez sur `Installations` puis cliquez sur 📂 à l'installation de Fabric
 1. Téléchargez la version de votre choix se finissant par `-MultiMC` dans les [releases](https://github.com/clementinise/CrawdotMC/releases)
 1. *(Si vous ne voyez aucun mod dans le zip ou n'en voyez qu'un, vous avez téléchargé la mauvaise version.)*
-1. Ouvrez le fichier zip, allez dans `Crawbot` > `minecraft`
+1. Ouvrez le fichier zip, allez dans `Crawdot` > `minecraft`
 1. Copiez tous les fichiers/dossiers du dossier `minecraft` du zip dans votre dossier `minecraft` _(Si demandé, remplacer les fichiers)_
 
 ### **Autres launchers**
