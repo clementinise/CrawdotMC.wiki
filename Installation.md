@@ -24,4 +24,4 @@
 
 ### **Autres launchers**
 
-Techniquement, vous pouvez l'installer dans d'autres lanceurs qui prennent en charge les modpacks Curseforge ou dans n'importe quel lanceur en suivant les instructions vanille. Cependant, je ne leur apporte aucun soutien.
+Techniquement, vous pouvez l'installer dans d'autres launchers qui prennent en charge l'importation des modpacks Curseforge ou dans n'importe quel launcher en suivant les instructions de Minecraft Vanilla.
