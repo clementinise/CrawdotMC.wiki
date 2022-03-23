@@ -22,6 +22,6 @@
 1. Ouvrez le fichier zip, allez dans `Crawbot` > `minecraft`
 1. Copiez tous les fichiers/dossiers du dossier `minecraft` du zip dans votre dossier `minecraft` _(Si demandé, remplacer les fichiers)_
 
-### **Autres lanceurs**
+### **Autres launchers**
 
 Techniquement, vous pouvez l'installer dans d'autres lanceurs qui prennent en charge les modpacks Curseforge ou dans n'importe quel lanceur en suivant les instructions vanille. Cependant, je ne leur apporte aucun soutien.
