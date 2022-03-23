@@ -1,1 +1,1 @@
-Welcome to the CrawdotMC wiki!
+Pour installer le modpack de Crawdot, vous pouvez suivre les instructions dans [installation](https://github.com/clementinise/CrawdotMC/wiki/Installation)
