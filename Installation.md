@@ -6,7 +6,7 @@
 1. Il ne vous reste plus qu'a choisir le .zip téléchargé au préalable
 
 ### **[MultiMC](https://multimc.org)**
-**1.17 nécessite _Java 16+_, 1.18 nécessite _Java 17+_. [(Télécharger Java)](https://www.oracle.com/java/technologies/downloads/)**
+**1.18 nécessite _Java 17+_. [(Télécharger Java)](https://www.oracle.com/java/technologies/downloads/)**
 
 1. Téléchargez la version de votre choix se finissant par `-MultiMC` dans les [releases](https://github.com/clementinise/CrawdotMC/releases)
 1. _(Si vous ne voyez aucun mod dans le zip ou n'en voyez qu'un, vous avez téléchargé la mauvaise version.)_
